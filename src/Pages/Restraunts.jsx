@@ -111,7 +111,7 @@ export default function Restaurants() {
         <h5 className="card-title">Modern Loft in the City Center</h5>
         <p className="card-text">Experience urban living at its finest with this modern loft. Conveniently located in the city center, it offers style, comfort, and easy access to dining and entertainment options.</p>
         <p className="card-text"><small className="text-body-secondary">Last updated 20 mins ago</small></p>
-        <Link to="stays/4" className="btm btn-primary">see more</Link>
+        <Link to="/stays/4" className="btm btn-primary">see more</Link>
       </div>
     </div>
   </div>
